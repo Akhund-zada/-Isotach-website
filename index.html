@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141416">
+  <meta name="description" content="Isotach is an independent Pre-Alpha desktop project for keeping AI conversations and project context in one workspace.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Isotach — Many minds. One workspace.</title>
+  <link rel="icon" href="./assets/isotach.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="home">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Isotach home">
+        <img src="./assets/isotach.svg" alt="" width="36" height="36">Isotach
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+        <a href="#status">Status</a>
+        <a class="nav-cta" href="#testing">Closed testing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="shell hero-content">
+        <a class="pill" href="#status"><span class="dot"></span>v0.1.0 Pre-Alpha</a>
+        <h1>Many minds.<br><em>One workspace.</em></h1>
+        <p class="hero-copy">Keep AI conversations, project decisions, and reusable context together in a desktop workspace.</p>
+        <div class="actions">
+          <a class="button primary" href="#workspace">Explore the workspace</a>
+          <a class="button secondary" href="#status">Development status</a>
+        </div>
+      </div>
+      <figure class="shell showcase" id="workspace">
+        <div class="window">
+          <div class="window-bar">
+            <span class="window-mark" aria-hidden="true"></span>
+            <span id="view-label">Desktop workspace</span>
+            <a class="full-image" id="full-image" href="./assets/app-workspace.png">Open screenshot</a>
+          </div>
+          <img id="app-image" class="app-image" src="./assets/app-workspace.png" width="1100" height="600" alt="The Isotach desktop app showing a sample conversation for the fictional Atlas field guide.">
+        </div>
+        <figcaption class="caption">
+          <div class="view-switch" aria-label="Screenshot view" hidden>
+            <button type="button" aria-pressed="true" data-view="workspace">Workspace</button>
+            <button type="button" aria-pressed="false" data-view="memory">Project memory</button>
+          </div>
+          <p>Actual Pre-Alpha interface · Fictional demo data</p>
+        </figcaption>
+        <noscript><p><a href="./assets/app-memory.png">View the project memory screenshot</a></p></noscript>
+      </figure>
+    </div>
+
+    <section class="shell section split" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About Isotach</p>
+        <h2 id="about-title">Pick up where<br>you left off.</h2>
+      </div>
+      <div class="body-copy">
+        <p>Isotach is an independent software project at the Pre-Alpha stage. It is not a registered company.</p>
+        <p>The prototype gives each project a place for conversations, requirements, and decisions. Its Context Passport packages selected project information into a portable JSON file you can review before reusing it.</p>
+      </div>
+    </section>
+
+    <section class="shell section" id="features" aria-labelledby="features-title">
+      <p class="eyebrow">Available in the prototype</p>
+      <h2 id="features-title">What you can do today.</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3zM3 7V5h7l2 2h6v2"/></svg>
+          <h3>Organize by project</h3>
+          <p>Keep goals, requirements, and decisions in project memory. Enable local chat history when you want to revisit a conversation.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM14 3v4h4M9 11h6m-6 4h6"/></svg>
+          <h3>Carry context forward</h3>
+          <p>Preview and export a Context Passport as JSON. Advanced mode lets you set a size limit and exclude individual records.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zm5 15h6m-3-4v4M8 9l2 2-2 2m4 0h4"/></svg>
+          <h3>Chat with a local model</h3>
+          <p>Send text to an installed model through Ollama. Review recent messages and project memory before including them in a request.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section split" id="technology" aria-labelledby="tech-title">
+      <div>
+        <p class="eyebrow">Technology</p>
+        <h2 id="tech-title">A local desktop stack.</h2>
+        <p class="section-note">Pre-Alpha project data and local history are stored in plain text. Use fictional or sample data.</p>
+      </div>
+      <dl class="stack">
+        <div><dt>Desktop</dt><dd>Python · Qt Quick / QML</dd></div>
+        <div><dt>Storage</dt><dd>SQLite</dd></div>
+        <div><dt>Context exchange</dt><dd>Context Passport · JSON</dd></div>
+        <div><dt>Local model runtime</dt><dd>Ollama</dd></div>
+      </dl>
+    </section>
+
+    <section class="shell section" id="status" aria-labelledby="status-title">
+      <p class="eyebrow">Development status</p>
+      <h2 id="status-title">Pre-Alpha in development.</h2>
+      <p class="section-note">External provider integrations are outside the current desktop release.</p>
+      <ul class="provider-list">
+        <li><strong>OpenAI</strong><span>Sign in with ChatGPT is planned, subject to OpenAI approval.</span><small>Planned</small></li>
+        <li><strong>Google Gemini</strong><span>Integration is under evaluation, subject to eligibility and applicable terms.</span><small>Under evaluation</small></li>
+        <li><strong>Anthropic Claude</strong><span>The Claude Messages adapter has been tested with mocked responses. Live access is a separate milestone.</span><small>Prototype only</small></li>
+      </ul>
+    </section>
+
+    <section class="shell testing-wrap" id="testing" aria-labelledby="testing-title">
+      <div class="testing">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Closed testing</p>
+          <h2 id="testing-title">Invitations are on hold.</h2>
+        </div>
+        <div class="body-copy">
+          <p>Closed testing is being prepared. Before invitations, the project needs a clean Windows test, a dependency license review, and a hands-on run of the current build with a local model.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="#home" aria-label="Isotach home"><img src="./assets/isotach.svg" alt="" width="32" height="32">Isotach</a>
+    <p>Independent software project · Pre-Alpha</p>
+    <a class="back" href="#home">Back to top</a>
+  </footer>
+</body>
+</html>
