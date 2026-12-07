@@ -1,141 +1,101 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141416">
-  <meta name="description" content="Isotach is an independent Pre-Alpha desktop project for keeping AI conversations and project context in one workspace.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Isotach — Many minds. One workspace.</title>
-  <link rel="icon" href="./assets/isotach.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./site.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070D12">
+<meta name="description" content="Isotach is an independent AI workspace for local models, project memory and portable context.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Many minds. One workspace. · Isotach</title>
+<link rel="canonical" href="https://akhund-zada.github.io/-Isotach-website/">
+<link rel="alternate" hreflang="en" href="https://akhund-zada.github.io/-Isotach-website/">
+<link rel="alternate" hreflang="ru" href="https://akhund-zada.github.io/-Isotach-website/ru/">
+<link rel="alternate" hreflang="x-default" href="https://akhund-zada.github.io/-Isotach-website/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isotach">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Many minds. One workspace. · Isotach">
+<meta property="og:description" content="Isotach is an independent AI workspace for local models, project memory and portable context.">
+<meta property="og:url" content="https://akhund-zada.github.io/-Isotach-website/">
+<meta property="og:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Isotach brand on a teal architecture diagram">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="./assets/isotach.svg">
+<link rel="stylesheet" href="./styles.css">
+<script src="./journal.js" defer></script>
+<script src="./site.js" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header" id="home">
-    <div class="shell header-inner">
-      <a class="brand" href="#home" aria-label="Isotach home">
-        <img src="./assets/isotach.svg" alt="" width="36" height="36">Isotach
-      </a>
-      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
-      <nav id="navigation" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#features">Features</a>
-        <a href="#technology">Technology</a>
-        <a href="#status">Status</a>
-        <a class="nav-cta" href="#testing">Closed testing</a>
-      </nav>
+<body data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap navbar">
+  <a class="wordmark" href="index.html" aria-label="Isotach home"><img src="./assets/isotach.svg" width="36" height="36" alt="">Isotach</a>
+  <button class="menu button" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="index.html#technology">Technology</a>
+    <a href="index.html#ecosystem">Ecosystem</a>
+    <a href="index.html#progress">Progress</a>
+    <a href="providers.html">For AI providers</a>
+  </nav>
+  <a class="language" rel="alternate" data-language="ru" hreflang="ru" lang="ru" href="./ru/index.html">Русский</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-content">
+    <p class="kicker signal">Independent AI workspace · Pre-Alpha</p>
+    <h1>Many minds.<br><em>One workspace.</em></h1>
+    <p class="lede">An independent AI workspace designed to connect intelligence across providers while preserving user context, privacy and control.</p>
+    <div class="actions"><a class="button primary" href="#technology">Explore Technology</a><a class="button secondary" href="providers.html">Partner with Isotach</a><a class="text-link" href="#progress">Development Progress</a></div>
+  </div>
+  <div class="architecture" aria-label="Interactive architecture map">
+    <div class="panel-head"><span>WORKSPACE ARCHITECTURE</span><span class="signal">Prototype map</span></div>
+    <div class="diagram">
+     <svg class="routes" viewBox="0 0 500 300" preserveAspectRatio="none" aria-hidden="true"><path d="M110 45H205Q250 45 250 90V150M390 45H295Q250 45 250 90M110 150H390M110 255H205Q250 255 250 210V150M390 255H295Q250 255 250 210" /></svg>
+     <button type="button" class="node local" data-node="local" data-title="Local models" data-detail="Strict local Ollama has been tested with fictional prompts." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg><span>Local models<small>Implemented</small></span></button><button type="button" class="node cloud" data-node="cloud" data-title="Cloud models" data-detail="OpenRouter has a prototype route. Live authorization and requests await validation." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18a4 4 0 1 1 .8-7.9 6 6 0 0 1 11.5 1.5A3.2 3.2 0 0 1 18 18z"/></svg><span>Cloud models<small>In development</small></span></button>
+     <button type="button" class="node memory" data-node="memory" data-title="Project memory" data-detail="Project records live separately from chat history and carry a review status." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg><span>Project memory<small>Implemented</small></span></button>
+     <button class="node core" type="button" data-node="core" data-title="Context Passport" data-detail="Portable, structured records keep selected project context available across sessions." aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5m-5 4h5"/></svg><span>Context Passport<small>Implemented</small></span></button>
+     <button type="button" class="node permissions" data-node="permissions" data-title="Permissions" data-detail="The prototype previews selected context and requires separate consent for external transmission." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg><span>Permissions<small>Implemented</small></span></button><button type="button" class="node automation" data-node="automation" data-title="Automation" data-detail="Local suggestions work. Routing, workflows and scheduling are future capabilities." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg><span>Automation<small>In development</small></span></button><button type="button" class="node cost" data-node="cost" data-title="Cost controls" data-detail="The Cost Engine is planned. Prototype OpenRouter guards cover paid and unknown routes." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a9 9 0 1 1 16 0zM12 15l4-5"/></svg><span>Cost controls<small>Planned</small></span></button>
     </div>
-  </header>
-
-  <main id="main">
-    <div class="hero">
-      <div class="hero-art" aria-hidden="true"></div>
-      <div class="shell hero-content">
-        <a class="pill" href="#status"><span class="dot"></span>v0.1.0 Pre-Alpha</a>
-        <h1>Many minds.<br><em>One workspace.</em></h1>
-        <p class="hero-copy">Keep AI conversations, project decisions, and reusable context together in a desktop workspace.</p>
-        <div class="actions">
-          <a class="button primary" href="#workspace">Explore the workspace</a>
-          <a class="button secondary" href="#status">Development status</a>
-        </div>
-      </div>
-      <figure class="shell showcase" id="workspace">
-        <div class="window">
-          <div class="window-bar">
-            <span class="window-mark" aria-hidden="true"></span>
-            <span id="view-label">Desktop workspace</span>
-            <a class="full-image" id="full-image" href="./assets/app-workspace.png">Open screenshot</a>
-          </div>
-          <img id="app-image" class="app-image" src="./assets/app-workspace.png" width="1100" height="600" alt="The Isotach desktop app showing a sample conversation for the fictional Atlas field guide.">
-        </div>
-        <figcaption class="caption">
-          <div class="view-switch" aria-label="Screenshot view" hidden>
-            <button type="button" aria-pressed="true" data-view="workspace">Workspace</button>
-            <button type="button" aria-pressed="false" data-view="memory">Project memory</button>
-          </div>
-          <p>Actual Pre-Alpha interface · Fictional demo data</p>
-        </figcaption>
-        <noscript><p><a href="./assets/app-memory.png">View the project memory screenshot</a></p></noscript>
-      </figure>
-    </div>
-
-    <section class="shell section split" id="about" aria-labelledby="about-title">
-      <div>
-        <p class="eyebrow">About Isotach</p>
-        <h2 id="about-title">Pick up where<br>you left off.</h2>
-      </div>
-      <div class="body-copy">
-        <p>Isotach is an independent software project at the Pre-Alpha stage. It is not a registered company.</p>
-        <p>The prototype gives each project a place for conversations, requirements, and decisions. Its Context Passport packages selected project information into a portable JSON file you can review before reusing it.</p>
-      </div>
-    </section>
-
-    <section class="shell section" id="features" aria-labelledby="features-title">
-      <p class="eyebrow">Available in the prototype</p>
-      <h2 id="features-title">What you can do today.</h2>
-      <div class="feature-grid">
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3zM3 7V5h7l2 2h6v2"/></svg>
-          <h3>Organize by project</h3>
-          <p>Keep goals, requirements, and decisions in project memory. Enable local chat history when you want to revisit a conversation.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM14 3v4h4M9 11h6m-6 4h6"/></svg>
-          <h3>Carry context forward</h3>
-          <p>Preview and export a Context Passport as JSON. Advanced mode lets you set a size limit and exclude individual records.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zm5 15h6m-3-4v4M8 9l2 2-2 2m4 0h4"/></svg>
-          <h3>Chat with a local model</h3>
-          <p>Send text to an installed model through Ollama. Review recent messages and project memory before including them in a request.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell section split" id="technology" aria-labelledby="tech-title">
-      <div>
-        <p class="eyebrow">Technology</p>
-        <h2 id="tech-title">A local desktop stack.</h2>
-        <p class="section-note">Pre-Alpha project data and local history are stored in plain text. Use fictional or sample data.</p>
-      </div>
-      <dl class="stack">
-        <div><dt>Desktop</dt><dd>Python · Qt Quick / QML</dd></div>
-        <div><dt>Storage</dt><dd>SQLite</dd></div>
-        <div><dt>Context exchange</dt><dd>Context Passport · JSON</dd></div>
-        <div><dt>Local model runtime</dt><dd>Ollama</dd></div>
-      </dl>
-    </section>
-
-    <section class="shell section" id="status" aria-labelledby="status-title">
-      <p class="eyebrow">Development status</p>
-      <h2 id="status-title">Pre-Alpha in development.</h2>
-      <p class="section-note">External provider integrations are outside the current desktop release.</p>
-      <ul class="provider-list">
-        <li><strong>OpenAI</strong><span>Sign in with ChatGPT is planned, subject to OpenAI approval.</span><small>Planned</small></li>
-        <li><strong>Google Gemini</strong><span>Integration is under evaluation, subject to eligibility and applicable terms.</span><small>Under evaluation</small></li>
-        <li><strong>Anthropic Claude</strong><span>The Claude Messages adapter has been tested with mocked responses. Live access is a separate milestone.</span><small>Prototype only</small></li>
-      </ul>
-    </section>
-
-    <section class="shell testing-wrap" id="testing" aria-labelledby="testing-title">
-      <div class="testing">
-        <div>
-          <p class="eyebrow"><span class="dot"></span>Closed testing</p>
-          <h2 id="testing-title">Invitations are on hold.</h2>
-        </div>
-        <div class="body-copy">
-          <p>Closed testing is being prepared. Before invitations, the project needs a clean Windows test, a dependency license review, and a hands-on run of the current build with a local model.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="shell footer">
-    <a class="brand" href="#home" aria-label="Isotach home"><img src="./assets/isotach.svg" alt="" width="32" height="32">Isotach</a>
-    <p>Independent software project · Pre-Alpha</p>
-    <a class="back" href="#home">Back to top</a>
-  </footer>
-</body>
-</html>
+    <div class="map-detail" aria-live="polite"><strong>Context Passport</strong><p>Portable, structured records keep selected project context available across sessions.</p></div>
+  </div>
+</div></section>
+<section class="wrap proof" aria-label="Project checkpoints">
+  <div><strong>9 / 40</strong><span>Main milestones complete</span></div>
+  <div><strong>131 / 131</strong><span>Automated checks in the 010-K report</span></div>
+  <div><strong>Local</strong><span>Ollama text generation verified</span></div>
+</section>
+<div id="features" class="alias"></div><section class="wrap section" id="technology"><div class="section-heading"><p class="kicker">Technology</p><h2 id="technology-title">How Isotach works</h2><p>The building blocks behind the prototype and the capabilities still in development.</p></div>
+<div class="cards technology"><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg><span class="status good">Implemented</span><h3>Local-first architecture</h3><p>The Windows prototype runs its workspace, project database and Ollama connection on your device. Strict local mode checks that Ollama cloud access is disabled before sending text.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5m-5 4h5"/></svg><span class="status good">Implemented</span><h3>Context Passport</h3><p>Preview and export structured project context as JSON. Records carry their type, origin and review status. You can exclude individual records before transfer.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg><span class="status good">Implemented</span><h3>Independent project memory</h3><p>Store requirements, decisions and facts separately from chat history. Model replies enter memory as unverified until reviewed.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10 8-4 7m8-7 4 7M8 18h8"/></svg><span class="status work">In Development</span><h3>Multi-provider architecture</h3><p>Ollama works locally. The OpenRouter route is off by default and awaits an authorized live test. Provider access and permissions are evaluated separately.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg><span class="status work">In Development</span><h3>Intelligent automation</h3><p>Local model discovery, draft suggestions and assisted context selection exist in the prototype. Scheduling, routing and multi-step workflows are planned.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a9 9 0 1 1 16 0zM12 15l4-5"/></svg><span class="status ">Planned</span><h3>Cost Engine</h3><p>Usage estimates, budgets and comparisons are planned. The OpenRouter prototype currently blocks paid and unknown routes. This is a separate guard in the test implementation.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h18"/></svg><span class="status ">Planned</span><h3>Multimodal workflows</h3><p>The current prototype handles text. File, image and other input workflows depend on runtime and provider permission checks.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg><span class="status ">Awaiting Validation</span><h3>Privacy & security</h3><p>Context preview, consent and stale-context checks are implemented. Broader validation for public distribution is pending. Local history and backups are stored without encryption.</p></article></div></section>
+<section id="passport" class="band"><div class="wrap section"><div class="section-heading"><p class="kicker">Interactive demonstration</p><h2 id="passport-title">What follows your project?</h2><p>Start with a fictional project, switch recipients and choose exactly what the second model could see. This simulation never calls a model or sends data.</p></div>
+<div class="demo panel" data-records='[["brief","goal","Goal","Write a field guide for a fictional lunar habitat."],["brief","decision","Decision","Group chapters by habitat zone."],["brief","fact","Fact","The station has three habitat rings."],["brief","chat","Recent chat","Draft the greenhouse section next."],["studio","goal","Goal","Design signs for a fictional design exhibition."],["studio","decision","Decision","Use high-contrast signage at every entrance."],["studio","fact","Fact","The exhibition has two accessible entrances."],["studio","chat","Recent chat","Add a sign for the textile gallery."]]' data-locked="Confirmation for external transfer is off. The recipient preview is empty." data-empty="No records selected.">
+  <div class="demo-control"><label>Fictional project<select id="scenario"><option value="brief">Atlas field guide</option><option value="studio">Studio exhibition</option></select></label>
+   <p>Source model: Model A (local simulation)</p>
+   <label>Switch to recipient<select id="recipient"><option value="local">Model B · Local simulation</option><option value="external">Model C · External simulation</option></select></label>
+   <fieldset><legend>Context Passport selection</legend><label class="check"><input type="checkbox" name="record" value="goal" checked>Goal</label><label class="check"><input type="checkbox" name="record" value="decision" checked>Decision</label><label class="check"><input type="checkbox" name="record" value="fact" checked>Fact</label><label class="check"><input type="checkbox" name="record" value="chat" >Recent chat</label></fieldset>
+   <label class="check" id="consent-row" hidden><input type="checkbox" id="demo-consent">Simulate consent for this external recipient</label>
+  </div>
+  <div class="demo-previews"><div><h3>Structured package</h3><pre id="package-view" tabindex="0"></pre></div><div class="recipient-panel"><h3>Recipient preview</h3><div id="recipient-view" aria-live="polite"></div></div><noscript>Enable JavaScript for this local simulation.</noscript></div>
+</div>
+<div class="benchmark"><div class="section-heading"><p class="kicker">010-G · Engineering experiment</p><h3>A smaller handoff, measured in bytes</h3></div>
+<dl class="metrics"><div><dt>Original corpus</dt><dd>82,503 <small>bytes</small></dd></div><div><dt>Context Passport</dt><dd>4,236 <small>bytes</small></dd></div><div><dt>Reduction</dt><dd>94.87%</dd></div><div><dt>Record groups preserved</dt><dd>10 / 10</dd></div></dl>
+<details><summary>Method and limitations</summary><p>On December 4, 2026, the project measured a fixed engineering-document corpus and compact v2 JSON in UTF-8. A plain-text summary was 1,871 bytes and also preserved the ten target groups in manual review. The Passport added typed records, identifiers, provenance, review status and exclusions. All ten groups survived local validation, temporary SQLite import and rebuild. The experiment did not test a new model chat or measure tokens, costs, quota usage or answer quality.</p></details></div></div></section>
+<section class="wrap section" id="ecosystem"><div class="section-heading"><p class="kicker">Ecosystem & integrations</p><h2 id="ecosystem-title">One workspace, distinct routes</h2></div>
+<div class="cards providers"><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg><span class="status good">Locally verified</span><h3>Ollama</h3><p>Strictly local text generation verified through the QML adapter with cloud access disabled.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10 8-4 7m8-7 4 7M8 18h8"/></svg><span class="status work">In development</span><h3>OpenRouter</h3><p class="accent">Commercial integration eligibility confirmed</p><p>On December 4, 2026, OpenRouter support confirmed that Isotach may integrate its services and distribute the application commercially under its standard Terms of Service, without requiring special approval.</p><p>The integration is currently under development, with an architecture designed around individual user accounts and direct provider billing.</p><p>This confirmation does not constitute a formal partnership, endorsement, or special commercial agreement.</p></article></div>
+<h3 class="subhead">Planned or under evaluation</h3><ul class="provider-list"><li><strong>OpenAI</strong><span>Sign in with ChatGPT is planned, subject to OpenAI approval.</span></li><li><strong>Anthropic</strong><span>Claude Messages was tested with mocks. A separate local Claude Desktop MCP pilot read one fictional record.</span></li><li><strong>Google</strong><span>Gemini is under evaluation, subject to usage terms and eligibility.</span></li></ul><p class="note">Mistral, DeepSeek and xAI are potential discussion candidates. No implementation or partnership is announced.</p></section>
+<div id="workspace" class="alias"></div><section class="band" id="showcase"><div class="wrap section"><div class="section-heading"><p class="kicker">Product showcase</p><h2 id="showcase-title">Inside the desktop prototype</h2><p>Screen captures from 010-K, with fictional demo data.</p></div>
+<div class="gallery"><figure><a class="gallery-link" href="./assets/app-workspace.png" data-caption="Workspace" aria-label="Enlarge · Workspace"><img src="./assets/app-workspace.png" width="1280" height="720" alt="A local chat using the fictional North Wind project." loading="lazy"></a><figcaption><strong>Workspace</strong><p>A local chat using the fictional North Wind project.</p></figcaption></figure><figure><a class="gallery-link" href="./assets/app-memory.png" data-caption="Context Passport" aria-label="Enlarge · Context Passport"><img src="./assets/app-memory.png" width="1280" height="720" alt="A structured context preview before choosing a recipient." loading="lazy"></a><figcaption><strong>Context Passport</strong><p>A structured context preview before choosing a recipient.</p></figcaption></figure></div>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><strong id="lightbox-title"></strong><button type="button" class="button secondary" data-close>Close</button></div><img alt=""></dialog>
+<template id="video-slot"><video controls preload="metadata"><track kind="captions" default></video></template><div id="product-video" hidden></div></div></section>
+<div id="status" class="alias"></div><section class="wrap section" id="progress"><div class="section-heading"><p class="kicker">Development progress</p><h2 id="progress-title">The path to v1.0</h2><p>9 of 40 main milestones are complete. Task 010 remains open. Closed Pre-Alpha is not ready for invitations.</p></div>
+<div id="testing" class="alias"></div><div class="progress-line"><progress max="40" value="9" aria-label="Completed milestones">9 / 40</progress><strong>9/40</strong></div>
+<div class="roadmap"><article><h3>Core architecture</h3><p>Python, SQLite and Qt Quick prototype in use.</p></article><article><h3>AI connectivity</h3><p>Ollama verified. OpenRouter live validation pending.</p></article><article><h3>Context & memory</h3><p>Structured memory and Context Passport v2 implemented.</p></article><article><h3>Security</h3><p>Consent and request checks implemented. Release validation pending.</p></article><article><h3>Intelligent automation</h3><p>Local assists implemented. Orchestration planned.</p></article><article><h3>Multimodal processing</h3><p>Planned. Current experience is text-based.</p></article><article><h3>Cost management</h3><p>Cost Engine planned. Prototype guards block paid routes.</p></article><article><h3>Product release</h3><p>Task 010 open. Closed Pre-Alpha is not ready.</p></article></div>
+<div class="journal-head"><p class="kicker">Development journal</p><h3>Verified milestones</h3></div><ol class="journal" id="journal"></ol><noscript>The journal requires JavaScript to display its entries.</noscript></section>
+<section class="wrap section" id="about"><div class="about panel"><div class="section-heading"><p class="kicker">About Isotach</p><h2 id="about-title">Keep the project with the person</h2></div><div><p>Isotach is an independent software project in active Pre-Alpha development. It is not a registered company. Its aim is to make AI projects easier to resume across sessions and, where the provider permits it, across models.</p><p>We build around local project memory, deliberate context sharing and official provider integrations.</p><div class="actions"><a class="button secondary" href="privacy.html">Security & Privacy</a><a class="text-link" href="contact.html">Contact Isotach</a></div></div></div></section></main>
+<footer class="footer"><div class="wrap footer-inner">
+  <a class="wordmark" href="index.html"><img src="./assets/isotach.svg" alt="" width="32" height="32">Isotach</a>
+  <p>Independent software project · Pre-Alpha</p>
+  <nav aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="index.html#about">About</a></nav>
+</div></footer>
+</body></html>

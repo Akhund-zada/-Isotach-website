@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070D12">
+<meta name="description" content="Как Isotach работает с локальными данными, предпросмотром, согласием и учётными данными в Pre-Alpha.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Безопасность и приватность · Isotach</title>
+<link rel="canonical" href="https://akhund-zada.github.io/-Isotach-website/ru/privacy.html">
+<link rel="alternate" hreflang="en" href="https://akhund-zada.github.io/-Isotach-website/privacy.html">
+<link rel="alternate" hreflang="ru" href="https://akhund-zada.github.io/-Isotach-website/ru/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://akhund-zada.github.io/-Isotach-website/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isotach">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Безопасность и приватность · Isotach">
+<meta property="og:description" content="Как Isotach работает с локальными данными, предпросмотром, согласием и учётными данными в Pre-Alpha.">
+<meta property="og:url" content="https://akhund-zada.github.io/-Isotach-website/ru/privacy.html">
+<meta property="og:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Логотип Isotach на бирюзовой схеме архитектуры">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/isotach.svg">
+<link rel="stylesheet" href="../styles.css">
+<script src="../journal.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body data-page="privacy">
+<a class="skip" href="#main">К содержанию</a>
+<header class="header"><div class="wrap navbar">
+  <a class="wordmark" href="index.html" aria-label="Главная Isotach"><img src="../assets/isotach.svg" width="36" height="36" alt="">Isotach</a>
+  <button class="menu button" type="button" aria-controls="navigation" aria-expanded="false" hidden>Меню</button>
+  <nav id="navigation" aria-label="Основная навигация">
+    <a href="index.html#technology">Технологии</a>
+    <a href="index.html#ecosystem">Интеграции</a>
+    <a href="index.html#progress">Разработка</a>
+    <a href="providers.html">Для поставщиков</a>
+  </nav>
+  <a class="language" rel="alternate" data-language="en" hreflang="en" lang="en" href="../privacy.html">English</a>
+</div></header>
+<main id="main">
+<section class="inner-hero"><div class="wrap"><p class="kicker">Безопасность и приватность</p><h1>Что остаётся локальным и что можно передать.</h1><p class="lede">Текущие меры защиты и ограничения прототипа Isotach Pre-Alpha и его публичного сайта.</p></div></section>
+<section class="wrap section"><div class="privacy-list"><article><h3>Локальная обработка и хранение</h3><p>Память и необязательная история хранятся в SQLite на устройстве. Строгий локальный режим проверяет подключение Ollama перед отправкой запроса. История и копии пока не зашифрованы.</p></article><article><h3>Предпросмотр и изоляция чатов</h3><p>Передача переписки по умолчанию выключена. Можно проверить выбранную память и недавние реплики текущего чата. При изменении памяти нужно заново сформировать предпросмотр.</p></article><article><h3>Проверка правил и разрешений</h3><p>Проверка связывает проект, модель и получателя с просмотренным пакетом. Для внешнего запроса нужно отдельное согласие. Прототип OpenRouter проверяет допустимость, тариф и получателя. Живое испытание впереди.</p></article><article><h3>Хранение учётных данных</h3><p>Прототип OpenRouter для Windows хранит ключ в Windows Credential Manager. Авторизация и живой запрос ещё требуют разрешённого испытания.</p></article><article><h3>Приватность на сайте</h3><p>На сайте нет аналитики, форм и трекеров. Выбор языка хранится только в браузере. Демонстрация паспорта работает локально на вымышленных данных. Сайт размещён на GitHub Pages, публичные обращения идут через GitHub Issues по правилам GitHub.</p></article></div></section></main>
+<footer class="footer"><div class="wrap footer-inner">
+  <a class="wordmark" href="index.html"><img src="../assets/isotach.svg" alt="" width="32" height="32">Isotach</a>
+  <p>Независимый проект · Pre-Alpha</p>
+  <nav aria-label="Навигация в подвале"><a href="contact.html">Контакты</a><a href="privacy.html">Приватность</a><a href="index.html#about">О проекте</a></nav>
+</div></footer>
+</body></html>

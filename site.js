@@ -1,58 +1,185 @@
+'use strict';
+
+const compact = matchMedia('(max-width: 720px)');
 const menu = document.querySelector('.menu');
-const nav = document.querySelector('#navigation');
-const compact = window.matchMedia('(max-width: 760px)');
+const navigation = document.querySelector('#navigation');
 
 function setMenu(open) {
-  menu.setAttribute('aria-expanded', String(open));
-  nav.hidden = compact.matches && !open;
-}
-
-function syncMenu() {
   menu.hidden = !compact.matches;
-  setMenu(false);
+  menu.setAttribute('aria-expanded', String(open));
+  navigation.hidden = compact.matches && !open;
 }
-syncMenu();
-compact.addEventListener('change', syncMenu);
-menu.addEventListener('click', () => setMenu(nav.hidden));
-nav.addEventListener('click', (event) => {
+setMenu(false);
+compact.addEventListener('change', () => setMenu(false));
+menu.addEventListener('click', () => setMenu(navigation.hidden));
+document.querySelector('.header').addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && compact.matches && !navigation.hidden) {
+    menu.focus();
+    setMenu(false);
+  }
+});
+navigation.addEventListener('click', (event) => {
   if (compact.matches && event.target.closest('a')) {
     menu.focus({ preventScroll: true });
     setMenu(false);
   }
 });
-document.querySelector('.header').addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && compact.matches && !nav.hidden) {
-    menu.focus();
-    setMenu(false);
+
+const language = document.querySelector('[data-language]');
+const languageKey = 'isotach-language';
+try {
+  const preferredLanguage = localStorage.getItem(languageKey);
+  if (document.documentElement.lang === 'en' && document.body.dataset.page === 'index'
+      && !location.hash && preferredLanguage === 'ru') {
+    location.replace(language.href);
   }
+} catch {
+  // The language link still works when storage is disabled.
+}
+language.addEventListener('click', () => {
+  try { localStorage.setItem(languageKey, language.dataset.language); } catch {}
 });
 
-const gallery = document.querySelector('.view-switch');
-const appImage = document.querySelector('#app-image');
-const fullImage = document.querySelector('#full-image');
-const viewLabel = document.querySelector('#view-label');
-const galleryViews = {
-  workspace: {
-    title: 'Desktop workspace',
-    source: './assets/app-workspace.png',
-    description: 'The Isotach desktop app showing a sample conversation for the fictional Atlas field guide.',
-  },
-  memory: {
-    title: 'Project memory',
-    source: './assets/app-memory.png',
-    description: 'The Isotach project memory screen showing a fictional project goal, requirement, and decision.',
-  },
-};
-gallery.hidden = false;
-gallery.addEventListener('click', (event) => {
-  const button = event.target.closest('button[data-view]');
-  if (!button) return;
-  const view = galleryViews[button.dataset.view];
-  appImage.src = view.source;
-  appImage.alt = view.description;
-  fullImage.href = view.source;
-  viewLabel.textContent = view.title;
-  for (const option of gallery.querySelectorAll('button')) {
-    option.setAttribute('aria-pressed', String(option === button));
+const architecture = document.querySelector('.architecture');
+if (architecture) {
+  architecture.addEventListener('click', (event) => {
+    const node = event.target.closest('[data-node]');
+    if (!node) return;
+    for (const item of architecture.querySelectorAll('[data-node]')) {
+      item.setAttribute('aria-pressed', String(item === node));
+    }
+    architecture.querySelector('.map-detail strong').textContent = node.dataset.title;
+    architecture.querySelector('.map-detail p').textContent = node.dataset.detail;
+  });
+}
+
+const demo = document.querySelector('.demo');
+if (demo) {
+  const records = JSON.parse(demo.dataset.records);
+  const scenario = demo.querySelector('#scenario');
+  const recipient = demo.querySelector('#recipient');
+  const consent = demo.querySelector('#demo-consent');
+  const consentRow = demo.querySelector('#consent-row');
+  const output = demo.querySelector('#recipient-view');
+  const packageView = demo.querySelector('#package-view');
+  const panel = demo.querySelector('.recipient-panel');
+
+  function updatePreview(animate = false) {
+    const selected = [...demo.querySelectorAll('input[name="record"]:checked')].map((input) => input.value);
+    const context = records.filter(([project, kind]) => project === scenario.value && selected.includes(kind));
+    const external = recipient.value === 'external';
+    const permitted = !external || consent.checked;
+    consentRow.hidden = !external;
+    const payload = { illustrative: true, project: scenario.selectedOptions[0].text, records: context.map(([, type,, value]) => ({ type, value })) };
+    packageView.textContent = JSON.stringify(payload, null, 2);
+    const activeModel = document.createElement('strong');
+    activeModel.textContent = recipient.selectedOptions[0].text;
+    output.replaceChildren(activeModel);
+    if (!permitted || !context.length) {
+      const note = document.createElement('p');
+      note.textContent = permitted ? demo.dataset.empty : demo.dataset.locked;
+      output.append(note);
+    } else {
+      const list = document.createElement('ul');
+      for (const [,, label, value] of context) {
+        const entry = document.createElement('li');
+        entry.textContent = label + ' — ' + value;
+        list.append(entry);
+      }
+      output.append(list);
+    }
+    if (animate) {
+      panel.classList.remove('arrived');
+      requestAnimationFrame(() => requestAnimationFrame(() => panel.classList.add('arrived')));
+    }
   }
-});
+  demo.addEventListener('change', (event) => {
+    if (event.target !== consent) consent.checked = false;
+    updatePreview(true);
+  });
+  updatePreview();
+}
+
+const dialog = document.querySelector('#lightbox');
+if (dialog && typeof dialog.showModal === 'function') {
+  let opener;
+  for (const link of document.querySelectorAll('.gallery-link')) {
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      dialog.querySelector('strong').textContent = link.dataset.caption;
+      const image = dialog.querySelector('img');
+      image.src = link.href;
+      image.alt = link.querySelector('img').alt;
+      dialog.showModal();
+    });
+  }
+  dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => opener?.focus());
+}
+
+const journal = document.querySelector('#journal');
+if (journal && typeof developmentJournal !== 'undefined') {
+  const russian = document.documentElement.lang === 'ru';
+  const labels = { 'Experiment 002': 'Эксперимент 002', 'Owner-supplied': 'По сообщению владельца' };
+  const format = new Intl.DateTimeFormat(russian ? 'ru-RU' : 'en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
+  for (const [date, title, titleRu, description, descriptionRu, source] of [...developmentJournal].reverse()) {
+    const entry = document.createElement('li');
+    const stamp = document.createElement(date ? 'time' : 'span');
+    if (date) {
+      stamp.dateTime = date;
+      stamp.textContent = format.format(new Date(date));
+    } else {
+      stamp.textContent = source;
+    }
+    const body = document.createElement('div');
+    const heading = document.createElement('strong');
+    const note = document.createElement('p');
+    heading.textContent = russian ? titleRu : title;
+    note.textContent = russian ? descriptionRu : description;
+    const evidence = russian ? labels[source] || source : source;
+    if (date) {
+      const ref = document.createElement('small');
+      ref.textContent = evidence;
+      body.append(heading, note, ref);
+    } else {
+      body.append(heading, note);
+    }
+    entry.append(stamp, body);
+    journal.append(entry);
+  }
+}
+
+const videoSlot = document.querySelector('#product-video[data-source]');
+if (videoSlot) {
+  const video = document.querySelector('#video-slot').content.firstElementChild.cloneNode(true);
+  video.src = videoSlot.dataset.source;
+  if (videoSlot.dataset.captions) {
+    const track = video.querySelector('track');
+    track.src = videoSlot.dataset.captions;
+    track.srclang = document.documentElement.lang;
+    track.label = track.srclang === 'ru' ? 'Русский' : 'English';
+  } else {
+    video.querySelector('track').remove();
+  }
+  videoSlot.replaceChildren(video);
+  videoSlot.hidden = false;
+}
+
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reveal = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal-enter');
+        reveal.unobserve(entry.target);
+      }
+    }
+  }, { threshold: .15 });
+  for (const section of document.querySelectorAll('.section-heading, .gallery figure')) {
+    reveal.observe(section);
+  }
+}
