@@ -3,49 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070D12">
-<meta name="description" content="Read how Isotach handles local data, context review, consent and credential storage in Pre-Alpha.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Security & privacy · Isotach</title>
+<meta name="theme-color" content="#171819">
+<meta name="description" content="Learn what stays on your device, when data may be shared and how permission works.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Privacy · Isotach</title>
 <link rel="canonical" href="https://akhund-zada.github.io/-Isotach-website/privacy.html">
 <link rel="alternate" hreflang="en" href="https://akhund-zada.github.io/-Isotach-website/privacy.html">
 <link rel="alternate" hreflang="ru" href="https://akhund-zada.github.io/-Isotach-website/ru/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://akhund-zada.github.io/-Isotach-website/privacy.html">
+
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Isotach">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Security & privacy · Isotach">
-<meta property="og:description" content="Read how Isotach handles local data, context review, consent and credential storage in Pre-Alpha.">
+<meta property="og:title" content="Privacy · Isotach">
+<meta property="og:description" content="Learn what stays on your device, when data may be shared and how permission works.">
 <meta property="og:url" content="https://akhund-zada.github.io/-Isotach-website/privacy.html">
 <meta property="og:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Isotach brand on a teal architecture diagram">
+<meta property="og:image:alt" content="Isotach logo and the product headline">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="./assets/isotach.svg">
+<meta name="twitter:title" content="Privacy · Isotach">
+<meta name="twitter:description" content="Learn what stays on your device, when data may be shared and how permission works.">
+<meta name="twitter:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-en.png">
+<link rel="icon" href="./assets/isotach.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./styles.css">
-<script src="./journal.js" defer></script>
+
 <script src="./site.js" defer></script>
 </head>
-<body data-page="privacy">
+<body id="home" data-page="privacy">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="wrap navbar">
-  <a class="wordmark" href="index.html" aria-label="Isotach home"><img src="./assets/isotach.svg" width="36" height="36" alt="">Isotach</a>
-  <button class="menu button" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
-  <nav id="navigation" aria-label="Main navigation">
-    <a href="index.html#technology">Technology</a>
-    <a href="index.html#ecosystem">Ecosystem</a>
-    <a href="index.html#progress">Progress</a>
-    <a href="providers.html">For AI providers</a>
-  </nav>
-  <a class="language" rel="alternate" data-language="ru" hreflang="ru" lang="ru" href="./ru/privacy.html">Русский</a>
+  <a class="wordmark" href="index.html" aria-label="Isotach home"><img src="./assets/isotach.svg" width="34" height="34" alt="">Isotach</a>
+  <button type="button" class="menu button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="features.html">Features</a><a href="passport.html">Context Passport</a><a href="technology.html">Technology</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></nav>
+  <a class="language" rel="alternate" data-language="ru" lang="ru" hreflang="ru" aria-label="Open this page in Russian" href="./ru/privacy.html">RU</a>
 </div></header>
 <main id="main">
 <section class="inner-hero"><div class="wrap"><p class="kicker">Security & privacy</p><h1>What stays local. What can be shared.</h1><p class="lede">The current safeguards and limits of the Isotach Pre-Alpha prototype and its public website.</p></div></section>
-<section class="wrap section"><div class="privacy-list"><article><h3>Local processing and storage</h3><p>Project memory and optional chat history reside in SQLite on the device. Strict local mode checks the Ollama connection before sending a prompt. Local history and backups are currently unencrypted.</p></article><article><h3>Context inspection and chat isolation</h3><p>Chat history is off by default for requests. You can review selected memory and recent messages from the current chat. A changed memory snapshot requires a new preview.</p></article><article><h3>Policy Gate and provider permissions</h3><p>The request gate binds project, model and recipient to the reviewed payload. External requests require separate consent. Prototype OpenRouter checks cover eligibility, pricing and recipient before transmission. Live validation is pending.</p></article><article><h3>Credential storage</h3><p>The Windows OpenRouter prototype uses Windows Credential Manager for the key. The account connection and live request still require an authorized test.</p></article><article><h3>Website privacy</h3><p>This site has no analytics, forms or tracking scripts. Language preference is saved only in your browser. The Context Passport demo runs locally using fictional data. GitHub Pages hosts the site and GitHub Issues handles public inquiries under GitHub’s policies.</p></article></div></section></main>
+<section class="wrap section"><div class="privacy-list"><article><h3>Local processing and storage</h3><p>Project memory and optional chat history reside in SQLite on the device. Strict local mode checks the Ollama connection before sending a prompt. Local history and backups are currently unencrypted.</p></article><article><h3>Context inspection and chat isolation</h3><p>Chat history is off by default for requests. You can review selected memory and recent messages from the current chat. A changed memory snapshot requires a new preview.</p></article><article><h3>Policy Gate and provider permissions</h3><p>The request gate binds project, model and recipient to the reviewed payload. External requests require separate consent. Prototype OpenRouter checks cover eligibility, pricing and recipient before transmission. Live free OpenRouter routes have been tested; availability and price are rechecked.</p></article><article><h3>Credential storage</h3><p>OpenRouter credentials and OAuth connections are isolated from the project database. Account access and data consent are checked separately.</p></article><article><h3>Website privacy</h3><p>This site has no analytics, forms or tracking scripts. Language preference is saved only in your browser. The Context Passport demo runs locally using fictional data. GitHub Pages hosts the site and GitHub Issues handles public inquiries under GitHub’s policies.</p></article></div></section><section class="wrap section slim"><div class="section-heading" data-reveal><p class="kicker">Privacy modes</p><h2 id="privacy-road-title">Standard, Private and Local</h2><p class="lede">PRIVATE is the default and requires verified retention conditions; STANDARD allows approved external routes; LOCAL blocks external requests. Ordinary text consent does not extend to history, passports or attachments.</p></div></section></main>
 <footer class="footer"><div class="wrap footer-inner">
-  <a class="wordmark" href="index.html"><img src="./assets/isotach.svg" alt="" width="32" height="32">Isotach</a>
-  <p>Independent software project · Pre-Alpha</p>
-  <nav aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="index.html#about">About</a></nav>
+  <div><a class="wordmark" href="index.html"><img src="./assets/isotach.svg" width="34" height="34" alt="">Isotach</a><p>Independent product in Pre-Alpha</p></div>
+  <nav aria-label="More about Isotach"><a href="partners.html">Partners</a><a href="journal.html">Development Journal</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://github.com/Akhund-zada/-Isotach-website">GitHub</a></nav>
 </div></footer>
 </body></html>

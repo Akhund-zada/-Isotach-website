@@ -1,4 +1,3 @@
-// [date (ISO or empty), English title, Russian title, English summary, Russian summary, evidence label]
 const developmentJournal = [
   [
     "2026-12-04",
@@ -47,5 +46,33 @@ const developmentJournal = [
     "010-K adds Deep Cyber and local assists. OpenRouter validation used a mocked transport. The report records 131/131 automated tests passing.",
     "В 010-K добавлены Deep Cyber и локальные подсказки. OpenRouter проверен с имитацией транспорта. В отчёте зафиксирован результат 131 из 131 теста.",
     "010-K"
-  ]
+  ],
+  [
+    "2026-12-07",
+    "010 FINAL acceptance checkpoint",
+    "Контрольная точка 010 FINAL",
+    "The report records 141/141 automated tests. Owner acceptance, live authorization and the Windows distribution checks remained open.",
+    "В отчёте зафиксирован 141 из 141 успешного теста. Ручная приёмка, живая авторизация и проверки распространения для Windows оставались открыты.",
+    "010 FINAL"
+  ],
+  [
+    "",
+    "010-OMEGA local and native checks",
+    "Локальные и нативные проверки 010-OMEGA",
+    "At that checkpoint, the full automated run passed 146/146. A compatible free OpenRouter route was not established.",
+    "На той контрольной точке автопрогон завершился результатом 146 из 146. Совместимый бесплатный маршрут OpenRouter не подтверждён.",
+    "010-OMEGA"
+  ],
+  [
+    "",
+    "010 OBSIDIAN Adaptive Workspace",
+    "Adaptive Workspace в 010 OBSIDIAN",
+    "Native checks at 1280×720 and 1920×1080 verified preservation of the conversation, draft, model and attached context when switching modes. The checkpoint remains open for owner acceptance.",
+    "Нативные проверки на 1280×720 и 1920×1080 подтвердили сохранение беседы, черновика, модели и контекста при переключении режимов. Контрольная точка ждёт ручной приёмки.",
+    "010 OBSIDIAN"
+  ],
+  ["2026-12-11", "Files, vision and release gates", "Файлы, vision и контроль выпуска", "Text PDFs, Office documents and compatible local image inputs were tested. 171/171 tests passed at 011 DISTRIBUTION; clean-Windows distribution remained pending.", "Проверены текстовые PDF, Office-документы и совместимые локальные изображения. В 011 DISTRIBUTION прошёл 171 тест из 171; распространение на чистой Windows оставалось открытым.", "011 DISTRIBUTION"],
+  ["2026-12-17", "Aurora: native UI and live connections", "Aurora: нативный интерфейс и подключения", "180/180 tests passed. Local Ollama and a zero-cost OpenRouter route returned test answers; the ChatGPT sign-in experiment obtained a catalog.", "180/180 тестов. Локальная Ollama и маршрут OpenRouter с нулевой стоимостью дали учебные ответы; эксперимент Sign in with ChatGPT получил каталог.", "012 AURORA"],
+  ["2026-12-18", "Native ChatGPT access and continuity", "Нативный доступ ChatGPT и преемственность", "Authorized ChatGPT plan requests confirmed text responses, restored conversation continuity and model switching. Financial and recipient checks remain required.", "Разрешённые запросы из квоты плана ChatGPT подтвердили текстовые ответы, восстановление беседы и переключение модели. Проверки лимита и получателя обязательны.", "013.1 / 013.2A"],
+  ["2026-12-18", "Unified model experience", "Единый каталог моделей", "194/194 tests passed. Model search, developer groups, favourites and recent models were verified in a separate candidate. Owner acceptance is pending; the main build remains on 013.1.", "194/194 тестов. Поиск, группировка по разработчикам, избранное и недавние проверены в отдельном кандидате. Ручная приёмка впереди; основная сборка остаётся на 013.1.", "013.2B"]
 ];

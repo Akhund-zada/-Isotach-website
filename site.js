@@ -1,6 +1,6 @@
 'use strict';
 
-const compact = matchMedia('(max-width: 720px)');
+const compact = matchMedia('(max-width: 800px)');
 const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
 
@@ -38,6 +38,7 @@ try {
 }
 language.addEventListener('click', () => {
   try { localStorage.setItem(languageKey, language.dataset.language); } catch {}
+  if (location.hash) language.hash = location.hash;
 });
 
 const architecture = document.querySelector('.architecture');
@@ -100,18 +101,40 @@ if (demo) {
   updatePreview();
 }
 
+const stage = document.querySelector('.product-frame');
+if (stage) {
+  const modes = [...stage.querySelectorAll('[data-mode]')];
+  const snapshots = [...stage.querySelectorAll('[data-mode-image]')];
+  const caption = stage.querySelector('[data-mode-caption]');
+  const enlarge = stage.querySelector('[data-enlarge]');
+  for (const mode of modes) {
+    mode.hidden = false;
+    mode.addEventListener('click', () => {
+      const name = mode.dataset.mode;
+      const snapshot = snapshots.find((image) => image.dataset.modeImage === name);
+      for (const image of snapshots) image.hidden = image !== snapshot;
+      for (const button of modes) button.setAttribute('aria-pressed', String(button === mode));
+      caption.textContent = snapshot.dataset.description;
+      enlarge.href = snapshot.src;
+      enlarge.dataset.caption = mode.textContent;
+    });
+  }
+  enlarge.dataset.caption = modes[0].textContent;
+}
+
 const dialog = document.querySelector('#lightbox');
 if (dialog && typeof dialog.showModal === 'function') {
   let opener;
-  for (const link of document.querySelectorAll('.gallery-link')) {
+  for (const link of document.querySelectorAll('[data-enlarge]')) {
     link.addEventListener('click', (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       opener = link;
-      dialog.querySelector('strong').textContent = link.dataset.caption;
+      const title = link.dataset.caption || link.getAttribute('aria-label');
+      dialog.querySelector('strong').textContent = title;
       const image = dialog.querySelector('img');
       image.src = link.href;
-      image.alt = link.querySelector('img').alt;
+      image.alt = link.querySelector('img')?.alt || title;
       dialog.showModal();
     });
   }
@@ -154,22 +177,6 @@ if (journal && typeof developmentJournal !== 'undefined') {
   }
 }
 
-const videoSlot = document.querySelector('#product-video[data-source]');
-if (videoSlot) {
-  const video = document.querySelector('#video-slot').content.firstElementChild.cloneNode(true);
-  video.src = videoSlot.dataset.source;
-  if (videoSlot.dataset.captions) {
-    const track = video.querySelector('track');
-    track.src = videoSlot.dataset.captions;
-    track.srclang = document.documentElement.lang;
-    track.label = track.srclang === 'ru' ? 'Русский' : 'English';
-  } else {
-    video.querySelector('track').remove();
-  }
-  videoSlot.replaceChildren(video);
-  videoSlot.hidden = false;
-}
-
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const reveal = new IntersectionObserver((entries) => {
     for (const entry of entries) {
@@ -179,7 +186,8 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       }
     }
   }, { threshold: .15 });
-  for (const section of document.querySelectorAll('.section-heading, .gallery figure')) {
+  for (const section of document.querySelectorAll('[data-reveal]')) {
     reveal.observe(section);
   }
 }
+
