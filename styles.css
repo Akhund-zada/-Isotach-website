@@ -269,3 +269,5 @@ progress {accent-color:var(--accent);width:100%;height:.85rem}
 .feature-current{margin-top:1.3rem}.feature-updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.5rem}.feature-updates article{border-top:1px solid var(--border);padding-top:1.2rem}.feature-updates p{margin-top:.6rem;color:var(--muted)}.verified-providers{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:800px){.current-showcase{grid-template-columns:1fr}.release-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.release-strip a{grid-column:1/-1;justify-self:start}.verified-providers{grid-template-columns:1fr}}
 @media(max-width:480px){.release-strip{gap:.6rem;grid-template-columns:repeat(3,minmax(0,1fr))}.release-strip strong{font-size:1.25rem}.release-strip span{font-size:.74rem}.feature-updates{grid-template-columns:1fr}.frame-bar{grid-template-columns:1fr auto}.frame-bar .mode-switch{grid-column:1/-1;grid-row:2;justify-self:stretch;justify-content:center}.frame-bar .enlarge{grid-column:2;grid-row:1}}
+
+#formatted-replies.current-showcase{margin-bottom:2.5rem}.reply-themes .current-media{min-width:0}.reply-themes{margin-top:0}
