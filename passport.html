@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171819">
+<meta name="description" content="See how selected project goals, facts, requirements and decisions can follow the next conversation.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Context Passport · Isotach</title>
+<link rel="canonical" href="https://akhund-zada.github.io/-Isotach-website/passport.html">
+<link rel="alternate" hreflang="en" href="https://akhund-zada.github.io/-Isotach-website/passport.html">
+<link rel="alternate" hreflang="ru" href="https://akhund-zada.github.io/-Isotach-website/ru/passport.html">
+<link rel="alternate" hreflang="x-default" href="https://akhund-zada.github.io/-Isotach-website/passport.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isotach">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Context Passport · Isotach">
+<meta property="og:description" content="See how selected project goals, facts, requirements and decisions can follow the next conversation.">
+<meta property="og:url" content="https://akhund-zada.github.io/-Isotach-website/passport.html">
+<meta property="og:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Isotach logo and the product headline">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Context Passport · Isotach">
+<meta name="twitter:description" content="See how selected project goals, facts, requirements and decisions can follow the next conversation.">
+<meta name="twitter:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-en.png">
+<link rel="icon" href="./assets/isotach.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+
+<script src="./site.js" defer></script>
+</head>
+<body id="home" data-page="passport">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap navbar">
+  <a class="wordmark" href="index.html" aria-label="Isotach home"><img src="./assets/isotach.svg" width="34" height="34" alt="">Isotach</a>
+  <button type="button" class="menu button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="features.html">Features</a><a href="passport.html" aria-current="page">Context Passport</a><a href="technology.html">Technology</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></nav>
+  <a class="language" rel="alternate" data-language="ru" lang="ru" hreflang="ru" aria-label="Open this page in Russian" href="./ru/passport.html">RU</a>
+</div></header>
+<main id="main">
+<section class="inner-hero wrap"><p class="kicker">Context Passport</p><h1>Pick up without explaining everything again.</h1><p class="lede">When you switch AI models, you can carry selected knowledge from the project. You decide what goes in and inspect what the recipient could see.</p></section>
+<section id="passport" class="band"><div class="wrap section"><ol class="flow passport-flow"><li>Project</li><li>Important knowledge</li><li>Context Passport</li><li>Another AI model</li></ol><p class="demo-note">Choose a fictional project, then select records and a recipient. This demonstration runs in the browser with two simulated routes and sends no requests to AI services.</p>
+<div class="demo panel" data-records='[["brief","goal","Goal","Write a field guide for a fictional lunar habitat."],["brief","decision","Decision","Group chapters by habitat zone."],["brief","fact","Fact","The station has three habitat rings."],["brief","chat","Recent chat","Draft the greenhouse section next."],["studio","goal","Goal","Design signs for a fictional design exhibition."],["studio","decision","Decision","Use high-contrast signage at every entrance."],["studio","fact","Fact","The exhibition has two accessible entrances."],["studio","chat","Recent chat","Add a sign for the textile gallery."],["brief","requirement","Requirement","Use metric units throughout the guide."],["studio","requirement","Requirement","Each sign must be readable from both approaches."]]' data-locked="Confirmation for external transfer is off. The recipient preview is empty." data-empty="No records selected.">
+  <div class="demo-control"><label>Fictional project<select id="scenario"><option value="brief">Atlas field guide</option><option value="studio">Studio exhibition</option></select></label>
+   <p>Source model: Model A (local simulation)</p>
+   <label>Switch to recipient<select id="recipient"><option value="local">Model B · Local simulation</option><option value="external">Model C · External simulation</option></select></label>
+   <fieldset><legend>Context Passport selection</legend><label class="check"><input type="checkbox" name="record" value="goal" checked>Goal</label><label class="check"><input type="checkbox" name="record" value="decision" checked>Decision</label><label class="check"><input type="checkbox" name="record" value="fact" checked>Fact</label><label class="check"><input type="checkbox" name="record" value="requirement" checked>Requirement</label><label class="check"><input type="checkbox" name="record" value="chat" >Recent chat</label></fieldset>
+   <label class="check" id="consent-row" hidden><input type="checkbox" id="demo-consent">Simulate consent for this external recipient</label>
+  </div>
+  <div class="demo-previews"><div><h3>Structured package</h3><pre id="package-view" tabindex="0"></pre></div><div class="recipient-panel"><h3>Recipient preview</h3><div id="recipient-view" aria-live="polite"></div></div><noscript>Enable JavaScript for this local simulation.</noscript></div>
+</div>
+<div class="benchmark"><div class="section-heading"><p class="kicker">010-G · Engineering experiment</p><h3>A smaller handoff, measured in bytes</h3></div>
+<dl class="metrics"><div><dt>Original corpus</dt><dd>82,503 <small>bytes</small></dd></div><div><dt>Context Passport</dt><dd>4,236 <small>bytes</small></dd></div><div><dt>Reduction</dt><dd>94.87%</dd></div><div><dt>Record groups preserved</dt><dd>10 / 10</dd></div></dl>
+<details><summary>Method and limitations</summary><p>On December 4, 2026, the project measured a fixed engineering-document corpus and compact v2 JSON in UTF-8. A plain-text summary was 1,871 bytes and also preserved the ten target groups in manual review. The Passport added typed records, identifiers, provenance, review status and exclusions. All ten groups survived local validation, temporary SQLite import and rebuild. The experiment did not test a new model chat or measure tokens, costs, quota usage or answer quality.</p></details></div></div></section>
+
+<section class="wrap section tech-details"><details><summary>How the desktop format works</summary><p>Context Passport v2 is portable JSON. Project records carry an identifier, category, provenance and review status. A preview can exclude records under a UTF-8 byte budget. Exports are separate from the project database. The demonstration above uses a simplified illustration of these fields.</p></details></section></main>
+<footer class="footer"><div class="wrap footer-inner">
+  <div><a class="wordmark" href="index.html"><img src="./assets/isotach.svg" width="34" height="34" alt="">Isotach</a><p>Independent product in Pre-Alpha</p></div>
+  <nav aria-label="More about Isotach"><a href="partners.html">Partners</a><a href="journal.html">Development Journal</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://github.com/Akhund-zada/-Isotach-website">GitHub</a></nav>
+</div></footer>
+</body></html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171819">
+<meta name="description" content="Как цели, факты, требования и решения проекта могут перейти в следующую беседу.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Context Passport · Isotach</title>
+<link rel="canonical" href="https://akhund-zada.github.io/-Isotach-website/ru/passport.html">
+<link rel="alternate" hreflang="en" href="https://akhund-zada.github.io/-Isotach-website/passport.html">
+<link rel="alternate" hreflang="ru" href="https://akhund-zada.github.io/-Isotach-website/ru/passport.html">
+<link rel="alternate" hreflang="x-default" href="https://akhund-zada.github.io/-Isotach-website/passport.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isotach">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Context Passport · Isotach">
+<meta property="og:description" content="Как цели, факты, требования и решения проекта могут перейти в следующую беседу.">
+<meta property="og:url" content="https://akhund-zada.github.io/-Isotach-website/ru/passport.html">
+<meta property="og:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Логотип Isotach и заголовок продукта">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Context Passport · Isotach">
+<meta name="twitter:description" content="Как цели, факты, требования и решения проекта могут перейти в следующую беседу.">
+<meta name="twitter:image" content="https://akhund-zada.github.io/-Isotach-website/assets/social-ru.png">
+<link rel="icon" href="../assets/isotach.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+
+<script src="../site.js" defer></script>
+</head>
+<body id="home" data-page="passport">
+<a class="skip" href="#main">К содержанию</a>
+<header class="header"><div class="wrap navbar">
+  <a class="wordmark" href="index.html" aria-label="Главная Isotach"><img src="../assets/isotach.svg" width="34" height="34" alt="">Isotach</a>
+  <button type="button" class="menu button" aria-controls="navigation" aria-expanded="false" hidden>Меню</button>
+  <nav id="navigation" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="features.html">Возможности</a><a href="passport.html" aria-current="page">Context Passport</a><a href="technology.html">Технологии</a><a href="roadmap.html">Дорожная карта</a><a href="about.html">О проекте</a></nav>
+  <a class="language" rel="alternate" data-language="en" lang="en" hreflang="en" aria-label="Открыть эту страницу на английском" href="../passport.html">EN</a>
+</div></header>
+<main id="main">
+<section class="inner-hero wrap"><p class="kicker">Context Passport</p><h1>Продолжайте работу без повторных объяснений.</h1><p class="lede">При смене нейросети вы можете перенести выбранные знания проекта. Вы решаете, что войдёт в пакет, и проверяете, что увидит получатель.</p></section>
+<section id="passport" class="band"><div class="wrap section"><ol class="flow passport-flow"><li>Проект</li><li>Важные знания</li><li>Context Passport</li><li>Другая нейросеть</li></ol><p class="demo-note">Выберите вымышленный проект, записи и получателя. Демонстрация работает в браузере с двумя имитациями маршрутов и не отправляет запросы к ИИ-сервисам.</p>
+<div class="demo panel" data-records='[["brief","goal","Цель","Подготовить путеводитель по вымышленной лунной станции."],["brief","decision","Решение","Сгруппировать главы по зонам станции."],["brief","fact","Факт","На станции три жилых кольца."],["brief","chat","Недавняя реплика","Далее подготовить раздел об оранжерее."],["studio","goal","Цель","Разработать навигацию для вымышленной выставки."],["studio","decision","Решение","Использовать контрастные указатели у каждого входа."],["studio","fact","Факт","У выставки два доступных входа."],["studio","chat","Недавняя реплика","Добавить указатель в зал текстиля."],["brief","requirement","Требование","Использовать метрические единицы во всём путеводителе."],["studio","requirement","Требование","Каждый указатель должен читаться с обеих сторон."]]' data-locked="Согласие на внешнюю передачу выключено. Предпросмотр получателя пуст." data-empty="Записи не выбраны.">
+  <div class="demo-control"><label>Вымышленный проект<select id="scenario"><option value="brief">Путеводитель Atlas</option><option value="studio">Выставка Studio</option></select></label>
+   <p>Исходная модель: модель A (локальная имитация)</p>
+   <label>Переключить получателя<select id="recipient"><option value="local">Модель B · локальная имитация</option><option value="external">Модель C · внешняя имитация</option></select></label>
+   <fieldset><legend>Состав Context Passport</legend><label class="check"><input type="checkbox" name="record" value="goal" checked>Цель</label><label class="check"><input type="checkbox" name="record" value="decision" checked>Решение</label><label class="check"><input type="checkbox" name="record" value="fact" checked>Факт</label><label class="check"><input type="checkbox" name="record" value="requirement" checked>Требование</label><label class="check"><input type="checkbox" name="record" value="chat" >Недавняя реплика</label></fieldset>
+   <label class="check" id="consent-row" hidden><input type="checkbox" id="demo-consent">Имитировать согласие для этого получателя</label>
+  </div>
+  <div class="demo-previews"><div><h3>Структурированный пакет</h3><pre id="package-view" tabindex="0"></pre></div><div class="recipient-panel"><h3>Предпросмотр получателя</h3><div id="recipient-view" aria-live="polite"></div></div><noscript>Для локальной демонстрации включите JavaScript.</noscript></div>
+</div>
+<div class="benchmark"><div class="section-heading"><p class="kicker">010-G · Инженерный эксперимент</p><h3>Более компактная передача, измеренная в байтах</h3></div>
+<dl class="metrics"><div><dt>Исходный корпус</dt><dd>82,503 <small>байта</small></dd></div><div><dt>Context Passport</dt><dd>4,236 <small>байт</small></dd></div><div><dt>Сокращение</dt><dd>94,87%</dd></div><div><dt>Групп записей сохранено</dt><dd>10 / 10</dd></div></dl>
+<details><summary>Методика и ограничения</summary><p>4 декабря 2026 года сравнили фиксированный корпус инженерных документов и компактный JSON v2 в UTF-8. Текстовое резюме заняло 1 871 байт и при ручной сверке также сохранило десять групп. Паспорт добавил типы, идентификаторы, происхождение, статус проверки и отметки об исключениях. Все десять групп сохранились после локальной валидации, импорта во временную SQLite и повторной сборки. Новый чат модели, токены, расходы, квота и качество ответа не измерялись.</p></details></div></div></section>
+
+<section class="wrap section tech-details"><details><summary>Как устроен формат приложения</summary><p>Context Passport v2 — переносимый JSON. У записей есть идентификатор, категория, происхождение и статус проверки. Из предпросмотра можно исключить записи и ограничить пакет бюджетом в байтах UTF-8. Экспорт отделён от базы проекта. В демонстрации выше показана упрощённая иллюстрация этих полей.</p></details></section></main>
+<footer class="footer"><div class="wrap footer-inner">
+  <div><a class="wordmark" href="index.html"><img src="../assets/isotach.svg" width="34" height="34" alt="">Isotach</a><p>Независимый продукт на стадии Pre-Alpha</p></div>
+  <nav aria-label="Подробнее об Isotach"><a href="partners.html">Для партнёров</a><a href="journal.html">Журнал разработки</a><a href="contact.html">Контакты</a><a href="privacy.html">Конфиденциальность</a><a href="https://github.com/Akhund-zada/-Isotach-website">GitHub</a></nav>
+</div></footer>
+</body></html>
